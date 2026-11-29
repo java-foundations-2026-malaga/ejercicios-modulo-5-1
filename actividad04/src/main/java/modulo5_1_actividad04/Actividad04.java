@@ -2,9 +2,15 @@ package modulo5_1_actividad04;
 
 public class Actividad04 {
     public static void main(String[] args) {
+
         int age = 20;
-        if (age) {
+
+        if (age >= 18) {
+
             System.out.println("Adulto");
+
         }
+
     }
+
 }
