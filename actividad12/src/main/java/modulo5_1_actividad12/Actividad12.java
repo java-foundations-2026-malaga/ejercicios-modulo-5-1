@@ -7,5 +7,9 @@ public class Actividad12 {
         String itemName = "cuaderno";
         boolean outOfStock = false;
         // TODO: muestra el estado del carrito.
+        if (outOfStock == false) {
+            System.out.println(quantity + " " + itemName + (quantity > 1 ? "s" : ""));
+            System.out.println("Total: " + price * quantity);
+        }
     }
 }
